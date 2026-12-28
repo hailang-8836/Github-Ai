@@ -1,0 +1,54 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Hailang DSH Plugins",
+    "zh": "海浪的 DSH 插件"
+  },
+  "description": {
+    "en": "DSH plugins published by hailang-8836.",
+    "zh": "由 hailang-8836 发布的 DeepSeek Harness 插件。"
+  },
+  "metadata": {
+    "categories": {
+      "session": {
+        "title": {
+          "en": "Sessions",
+          "zh": "会话"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "@local/dsh-session-delete",
+      "title": {
+        "en": "Delete sessions",
+        "zh": "删除会话"
+      },
+      "description": {
+        "en": "Adds a permanent Delete button and a Delete session menu action to every session, with confirmation and full history removal.",
+        "zh": "在每个会话行增加永久删除按钮和「删除会话」菜单项，确认后彻底移除会话及其子代理、侧边对话历史。"
+      },
+      "icon": "icon.svg",
+      "author": "hailang-8836",
+      "homepage": "https://github.com/hailang-8836/Github-Ai#readme",
+      "repository": {
+        "url": "https://github.com/hailang-8836/Github-Ai"
+      },
+      "metadata": {
+        "category": "session"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1798451634,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/hailang-8836/Github-Ai",
+            "commit": "67bddcd163cb427de1ea4388e29ec669ba4ed4b2"
+          }
+        }
+      ]
+    }
+  ]
+}
