@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Delete sessions",
+    "description": "Adds true permanent session deletion to DSH: hover a session row and click the trash button, or choose Delete session from the right-click / More menu. After confirmation it stops any running work and permanently removes the session, its subagent and side-chat histories, and its stored log. The workspace, files, and other sessions stay. Deletion cannot be undone. Works in the desktop and web apps; turning the plugin off removes both entry points."
+  }
+}
